@@ -7,3 +7,5 @@
 
 ## Page Descriptions
 <img width="884" alt="Screen Shot 2024-02-16 at 7 35 48 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/ed06fc2b-fd57-46b9-9826-dfcceef534e0">
+
+<img width="899" alt="Screen Shot 2024-02-16 at 7 41 02 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/b4963901-6bd8-44c8-8587-bcb43af57ca7">
