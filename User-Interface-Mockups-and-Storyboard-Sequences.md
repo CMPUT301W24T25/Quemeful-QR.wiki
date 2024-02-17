@@ -1,9 +1,10 @@
 ## UI Storyboards
 <img width="808" alt="Screen Shot 2024-02-16 at 1 26 29 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/d77727c7-05f1-44ee-8557-ad8552fe15c9">
 
-<img width="934" alt="Screen Shot 2024-02-16 at 7 31 01 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/a8d95368-5afc-437c-9444-a70360d7316f">
+<img width="940" alt="Screen Shot 2024-02-16 at 1 15 00 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/c9f25392-b64b-484e-9f95-7a3323bdc1de">
 
-<img width="957" alt="Screen Shot 2024-02-16 at 7 31 19 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/a9ed43f1-29d4-4e32-9055-d6035179a73f">
+<img width="955" alt="Screen Shot 2024-02-16 at 12 50 36 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/e88eb0dc-bbbd-435d-8ca9-b2378b170e12">
+
 
 ## Page Descriptions
 <img width="884" alt="Screen Shot 2024-02-16 at 7 35 48 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/ed06fc2b-fd57-46b9-9826-dfcceef534e0">
