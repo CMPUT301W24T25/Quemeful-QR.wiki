@@ -1,15 +1,15 @@
 ## UI Storyboards
-<img width="808" alt="Screen Shot 2024-02-16 at 1 26 29 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/d77727c7-05f1-44ee-8557-ad8552fe15c9">
+<img width="813" alt="Screen Shot 2024-03-08 at 3 48 55 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/ee3a807c-d7cc-48e1-be8f-4baaec1ca84b">
 
-<img width="940" alt="Screen Shot 2024-02-16 at 1 15 00 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/c9f25392-b64b-484e-9f95-7a3323bdc1de">
+<img width="940" alt="Screen Shot 2024-03-08 at 3 58 03 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/d02f21ff-26f1-496b-b97a-0129653d143b">
 
-<img width="955" alt="Screen Shot 2024-02-16 at 12 50 36 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/e88eb0dc-bbbd-435d-8ca9-b2378b170e12">
+<img width="945" alt="Screen Shot 2024-03-08 at 3 52 57 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/afa88f5c-4792-4a97-b541-757b9ddf98fb">
 
 
 ## Page Descriptions
-<img width="884" alt="Screen Shot 2024-02-16 at 7 35 48 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/ed06fc2b-fd57-46b9-9826-dfcceef534e0">
+<img width="858" alt="Screen Shot 2024-03-08 at 3 49 12 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/7ea24e1c-8888-4ea3-a455-35a90fb8221f">
 
-<img width="848" alt="Screen Shot 2024-02-16 at 7 45 25 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/1fa6ee1d-dc5c-4c4a-9259-ce514ac6341f">
+<img width="767" alt="Screen Shot 2024-03-08 at 3 56 06 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/9374c501-c3de-4f9c-aa0b-f8380c1402a1">
 
-<img width="899" alt="Screen Shot 2024-02-16 at 7 41 02 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/b4963901-6bd8-44c8-8587-bcb43af57ca7">
+<img width="940" alt="Screen Shot 2024-03-08 at 3 53 06 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/02bd51ea-a8dd-4373-847f-28f38d5731af">
 
