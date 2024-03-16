@@ -1,1 +1,1 @@
-<img width="923" alt="Screen Shot 2024-03-08 at 3 37 58 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/107163142/ad656eec-1a7e-472d-bc1f-40daa95c7c19">
+<img width="1021" alt="Screen Shot 2024-03-16 at 2 39 12 AM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/2917cb17-ef97-46c4-95ce-4132060f326a">
