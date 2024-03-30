@@ -35,6 +35,8 @@ March 21:
 - Recieved feedback on part 3
 - Division of stories and testing needed to be done taking feedback into account
 
+Note: There was discussion through text over the days about feedback for part 3, how to proceed forward, concerns regarding anything that wasn't running properly, etc.
+
 March 28:
 - Went over all user stories; what's done, what's not?
 - Updated each other on different updated versions before merging later
