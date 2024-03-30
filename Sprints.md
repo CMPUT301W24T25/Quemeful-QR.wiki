@@ -34,3 +34,8 @@ March 14:
 March 21:
 - Recieved feedback on part 3
 - Division of stories and testing needed to be done taking feedback into account
+
+March 28:
+- Went over all user stories; what's done, what's not?
+- Updated each other on different updated versions before merging later
+- Clarification on certain user stories (promotional QR, calendar, etc.)
