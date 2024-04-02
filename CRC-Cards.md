@@ -118,4 +118,292 @@
 |                                                       |  Firebase  |
 
 
+#####################################
 
+#  AdminDashboardAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  AdminDashboardFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  AdminEventAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  AdminEventDetailsActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  AdminEventFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Announcement
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Attendee
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  AttendeeAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  AttendeesList
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  CreateNewEventActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  DatePickerFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  DateUtils
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  EditProfileActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  EventClickListenerInterface
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  EventDetailsActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  EventHelper
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Events
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  EventsTodayAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  GenerateNewQRActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Home
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Location
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  MainActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  MapActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Milestone
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  MilestoneAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Notification
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  NotificationAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  Profile
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  RecieveNotifications
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  ScanQRActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  SendNotification
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  ShowNotificationsActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  TimePickerFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  UpcomingEventsAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  ViewAttendee
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
+
+#  ViewEventActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
+| a | b |
+| a | b |
