@@ -1,11 +1,33 @@
+**Sprint Planning & Meeting Notes**
+
+_**Project Part 0**_
+ - Team information (Subject line, Lab Section, Team Members) emailed to both Instructors by vtrac1 (only one member required to send).
+***
+
+_**Project Part 1**_
+- Decided project name - Quemeful-QR
+- Created a public git repository accessible to members, TAs and instructors via Github
+***
+
+_**Project Part 2**_ 
+February 4:
+- Created an initial product backlog with user stories for basic app requirements
+- Discussed stories and added story points + risk levels to each
+
 February 8:
-- Discussed storyboards that needed to be done
-- Divided sections of UI mockups + CRC cards in groups of 3
-- Uploaded product backlog on GitHub
+- Divided stories into administrator/organizer/attendee categories for storyboards 
+- Delegated each part to pairs to create UI mockups on Figma
+   - organizer view (babariya, suhanshk)
+   - administrator view (ddpatel1)
+   - attendee view (vtrac1, jahnabi)
+- Delegated CRC cards to (mmerchan)
 
 February 15:
-- Made sure there were no incongruencies between all mockups and they are all following same theme
-- Went over product backlog and decided on stories needed to be done by halfway checkpoint
+- Went over final storyboards, ensuring cohesion among all
+- Elected user stories for halfway-checkpoint submission
+***
+
+_**Project Part 3**_
 
 February 18:
 - Three-way division of stories needed to be done by halfway checkpoint 
