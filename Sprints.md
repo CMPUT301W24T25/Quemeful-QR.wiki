@@ -10,6 +10,7 @@ _**Project Part 1**_
 ***
 
 _**Project Part 2**_ 
+
 February 4:
 - Created an initial product backlog with user stories for basic app requirements
 - Discussed stories and added story points + risk levels to each
