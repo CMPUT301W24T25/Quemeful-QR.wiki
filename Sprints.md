@@ -64,3 +64,11 @@ March 28:
 - Went over all user stories; what's done, what's not?
 - Updated each other on different updated versions before merging later
 - Clarification on certain user stories (promotional QR, calendar, etc.)
+
+Note: Over the week, there were often discussions for fixing bugs, helping each other out, etc.
+
+April 4:
+- Final demo + questions with TA
+- Worked on how and what to merge --> everyone had different versions and there were merge conflicts
+- Outlined last minute bugs to be fixed, changes to be made, updates to be added
+- Multiple-hands-on testing
