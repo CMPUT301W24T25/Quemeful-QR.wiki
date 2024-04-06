@@ -71,4 +71,7 @@ April 4:
 - Final demo + questions with TA
 - Worked on how and what to merge --> everyone had different versions and there were merge conflicts
 - Outlined last minute bugs to be fixed, changes to be made, updates to be added
+   - mmerchan: fix notifs and announcements
+   - vtrac1 + jahnabi: add floating button for scanning QR code, fix geolocation button, put map in event details for organizer
+   - babariya: debugging
 - Multiple-hands-on testing
