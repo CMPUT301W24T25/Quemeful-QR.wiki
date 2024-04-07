@@ -295,18 +295,16 @@
 ##  MilestoneFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Work with Milestone Adapter and infalte fragment_milstonesto show correct milestones| MilestoneAdapter |
+
+
 
 ##  MilestoneAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Work with milestoneFragment and with EventDetailsActivity to show all milestones correctly in EventDetailsActivity | MilestoneFragment|
+|  | EventDetailsActivity |
+
 
 ##  Notification
 | Responsibilities | Collaborators  |
