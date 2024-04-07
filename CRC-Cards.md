@@ -212,45 +212,58 @@
 | a | b |
 | a | b |
 
+##  EventAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Inflates recycler view for events | Firebase |
+| Keeps track of count of events in view | EventHelper |
+|  | EventFragment |
+
 ##  EventClickListenerInterface
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Sets on click listener for given event | Event |
+| Called on by all methods dealing with events | EventHelper |
 
 ##  EventDetailsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Fetches details for given event from database | MapActivity |
+| Adjusts UI depending on user status (organizer/attendees) | EventHelper |
+| Allows organizers to see promotional QR code + attendees + milestones for their own events | Home |
+| Allows users to sign up for and check in to events | OpenEventPromotionActivity |
+
+##  EventFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Fetches events and their details | Home |
+| Fetches events for selected date | EventHelper |
 
 ##  EventHelper
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Sets and gets all information pertaining to event | All classes with "Event" in it |
+
+##  EventPromotionActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Fetches event from database | Firebase |
+| Allows organizer to create and share promotional QR code | GeneratePromotionalQRCodeActivity |
+|  | EventHelper |
 
 ##  Events
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Opens activity to create event | CreateNewEventActivity |
+| Implements calendar for users | CalendarFragment |
 
 ##  EventsTodayAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Fetches events from firebase | Firebase |
+| Fills recycler view for events occurring today | Home |
+| Allows administrators to delete event poster or event | ViewHolder |
+| Keeps track of count of events today | EventHelper |
 
 ##  GenerateNewQRActivity
 | Responsibilities | Collaborators  |
@@ -370,13 +383,13 @@
 | a | b |
 | a | b |
 
-##  UpcomingEventsAdapter
+##  EventsTodayAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Fetches events from firebase | Firebase |
+| Fills recycler view for upcoming events| Home |
+| Allows administrators to delete event poster or event | ViewHolder |
+| Keeps track of count of upcoming events | EventHelper |
 
 ##  ViewAttendee
 | Responsibilities | Collaborators  |
