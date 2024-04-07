@@ -399,7 +399,5 @@
 ##  ViewEventActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Sets the view once attendee checks into event | EventHelper |
+| Retrieves information about event from database | Firebase |
