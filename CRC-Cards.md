@@ -273,7 +273,7 @@
 | Uploads the generated unique attendee check-in QR codes as images in the firebase storage | FirebaseStorage |
 | Adds the generated unique attendee check-in QR codes as a field to the associated event in firebase database | FirebaseFirestore |
 
-##  GeneratePromotionalQRActivity
+##  GeneratePromotionalQRCodeActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Allows user to generate a unique promotional QR code and to share QR code Image | EventPromotionActivity |
@@ -320,8 +320,6 @@
 |------------------|----------------|
 | Work with Milestone Adapter and infalte fragment_milstonesto show correct milestones| MilestoneAdapter |
 
-
-
 ##  MilestoneAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
@@ -360,6 +358,14 @@
 | a | b |
 | a | b |
 | a | b |
+
+##  ReuseQRCodeActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Allows user to generate a unique QR code for attendee check-in | CreateNewEventActivity |
+| Fetches all attendee check-in QR codes stored in the firebase | FirebaseFirestore |
+| Prompts user to pick an existing QR code from the pop up fragment | ReuseQRCodeFragment |
+| Creates the pop up fragment using custom adapter | ReuseQRCodeAdapter |
 
 ##  ScanQRActivity
 | Responsibilities | Collaborators  |
