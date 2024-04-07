@@ -175,7 +175,7 @@
 | collaborate with AttendeeAdapter to show list of attendees  | AttendeeAdapter |
 | incorporate swipe to reload to show latest updates for attendees | AdminEventDetailsActivity |
 | work with appropirate fragments/Activities to go and from AttendesList | EventDetilasActivity |
-| Change the current fragment fro AttendeesList to Announcement | |
+| Change the current fragment fro AttendeesList to Announcement | Announcement |
 
 ##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
