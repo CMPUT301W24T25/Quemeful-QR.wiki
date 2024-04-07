@@ -337,8 +337,8 @@
 ##  NotificationAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Inflate fragment_show_notifications to show each notification in ShowNotificationActivity by filling out each individual notification | b |
-| Use Notification class to fill out each notification properly.  |  |
+| Inflate fragment_show_notifications to show each notification in ShowNotificationActivity by filling out each individual notification | ShowNotificationActivity   |
+| Use Notification class to fill out each notification properly.  | notification  |
 
 
 ##  Profile
