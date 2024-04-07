@@ -330,18 +330,16 @@
 ##  Notification
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Notification class to hold Event poster, Notification title, body and date_time | NotificationAdapter |
+| work with NotificationAdapter and ShowNotificationsActivity to fill out all notifications in ShowNotificationsActivity | ShowNotificationsActivity |
+
 
 ##  NotificationAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Inflate fragment_show_notifications to show each notification in ShowNotificationActivity by filling out each individual notification | b |
+| Use Notification class to fill out each notification properly.  |  |
+
 
 ##  Profile
 | Responsibilities | Collaborators  |
@@ -354,10 +352,10 @@
 ##  RecieveNotifications
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Work with GoogleServices and Firebase Cloud Messaging (FCM) to receive notification and parse all the data to build Notification when the app is open | Firebase Cloud Messaging (FCM) |
+| Work with AndroidManifest to open the ShowNotificationActivity when clicked on the notification | AndroidManifest  |
+| Inflate R.layout.notification |  |
+
 
 ##  ReuseQRCodeActivity
 | Responsibilities | Collaborators  |
@@ -393,9 +391,9 @@
 ##  ShowNotificationsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| inflate fragment_show_notifications_list to show all notifications stored in FirebaseFirestore for all events subscribed |FirebaseFirestore |
+| inflate fragment_show_notifications_list to show all notifications stored in FirebaseFirestore for all events subscribed by using NotificationAdapter to fill out each notification |FirebaseFirestore |
 | Work with AndroidManifest and Receivenotification to open ShowNotificationsActivity when clicked on notification | AndroidManifest |
-| Work with profile to open ShowNotificationsActivity to show notification and go back to previous page |Receivenotification   |
+| Work with profile to open ShowNotificationsActivity to show notification and go back to previous page | Receivenotification  |
 | | profile |
 
 
