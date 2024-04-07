@@ -157,26 +157,25 @@
 ##  Attendee
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Store all details related to attendee such as name and number of times checked in to an event | AttendeeAdapter |
+
 
 ##  AttendeeAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Set correct text for attendee name and number of times attendee checked in | FirebaseFirestore |
+| Use FirebaseFirestore to retrieve data from database to get correct details about attendee from EventID | Attendee |
+|  | AttendeeList |
+|  | ViewAttendee |
 
 ##  AttendeesList
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Inflate fragment_list_of_attendees to attach java class to the layout | FirebaseFirestore |
+| collaborate with AttendeeAdapter to show list of attendees  | AttendeeAdapter |
+| incorporate swipe to reload to show latest updates for attendees | AdminEventDetailsActivity |
+| work with appropirate fragments/Activities to go and from AttendesList | EventDetilasActivity |
+| Change the current fragment fro AttendeesList to Announcement | |
 
 ##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
