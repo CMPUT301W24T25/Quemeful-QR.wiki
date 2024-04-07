@@ -372,14 +372,16 @@
 |------------------|----------------|
 | Allows user to scan a QR code and display the event details on result | ViewEventActivity |
 
-
 ##  SendNotification
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Send Notification to given device or topic. | FirebaseFirestore |
+| get authorization key from FirebaseFirestore | OkHttpClient |
+| Use FCM (Firebase cloud messaging) to send notification using OkHttpClient | FirebaseMessaging (FCM) |
+| collaborate with other classes to send notification | Announcement |
+| | EventDetailsActivity |
+
+
 
 ##  ShareQRCodeActivity
 | Responsibilities | Collaborators  |
@@ -391,10 +393,11 @@
 ##  ShowNotificationsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
+| inflate fragment_show_notifications_list to show all notifications stored in FirebaseFirestore for all events subscribed |FirebaseFirestore |
+| Work with AndroidManifest and Receivenotification to open ShowNotificationsActivity when clicked on notification | b |
+| Work with profile to open ShowNotificationsActivity to show notification and go back to previous page | b |
 | a | b |
-| a | b |
-| a | b |
-| a | b |
+
 
 ##  TimePickerFragment
 | Responsibilities | Collaborators  |
