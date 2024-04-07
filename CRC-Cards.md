@@ -184,8 +184,7 @@
 ##  CalendarFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
+| Displays calendar on the events page for attendee to view a list of events | Events |
 
 ##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
