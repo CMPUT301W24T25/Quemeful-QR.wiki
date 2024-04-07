@@ -81,6 +81,5 @@ Note: Over the final weekend of the project, there was lots of back and forth in
 April 6:
 - Final storyboards updated
 - Final UML updated
-- Product backlog updated and completed
 - Work on CRC cards (split between group members, everyone took on a section of classes) continued
 - Debugging continued
