@@ -75,3 +75,12 @@ April 4:
    - vtrac1 + jahnabi: add floating button for scanning QR code, fix geolocation button, put map in event details for organizer
    - babariya: debugging
 - Multiple-hands-on testing
+
+Note: Over the final weekend of the project, there was lots of back and forth in terms of debugging (especially the issues mentioned on April 4th). There was consistent merging as seen on github repo history, renaming and refactoring to make codebase cleaner, etc.
+
+April 6:
+- Final storyboards updated
+- Final UML updated
+- Product backlog updated and completed
+- Work on CRC cards (split between group members, everyone took on a section of classes) continued
+- Debugging continued
