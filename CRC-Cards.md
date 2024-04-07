@@ -273,6 +273,13 @@
 | Uploads the generated unique attendee check-in QR codes as images in the firebase storage | FirebaseStorage |
 | Adds the generated unique attendee check-in QR codes as a field to the associated event in firebase database | FirebaseFirestore |
 
+##  GeneratePromotionalQRActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Allows user to generate a unique promotional QR code and to share QR code Image | EventPromotionActivity |
+| Uploads the generated unique promotional QR codes as images in the firebase storage | FirebaseStorage |
+| Adds the generated unique promotional QR codes as a field to the associated event in firebase database | FirebaseFirestore |
+
 ##  Home
 | Responsibilities | Collaborators  |
 |------------------|----------------|
