@@ -1,3 +1,4 @@
+## Project Part 2
 # Firebase
 | Responsibilities           | Collaborator           |
 |--------------------------|----------------|
@@ -119,6 +120,8 @@
 
 
 #####################################
+
+## Project Part 4
 
 #  AdminDashboardAdapter
 | Responsibilities | Collaborators  |
