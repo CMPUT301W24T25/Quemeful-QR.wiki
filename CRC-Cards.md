@@ -394,7 +394,7 @@
 ##  ViewAttendee
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Inflate fragment_view_attendee | AttendeeAdapter |
+| Inflate fragment view for attendee | AttendeeAdapter |
 
 ##  ViewEventActivity
 | Responsibilities | Collaborators  |
