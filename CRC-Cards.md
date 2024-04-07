@@ -152,12 +152,10 @@
 | Get Title and Description about an announcement from user deligate sending notification work to sendNotification to send notification and work with FirebaseFirestore to save the notification in database to view all announcements in case if user missed a notification  | SendNotification |
 | Go back to AttendeeList  | FirebaseFirestore |
 
-
 ##  Attendee
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Store all details related to attendee such as name and number of times checked in to an event | AttendeeAdapter |
-
 
 ##  AttendeeAdapter
 | Responsibilities | Collaborators  |
@@ -166,6 +164,7 @@
 | Use FirebaseFirestore to retrieve data from database to get correct details about attendee from EventID | Attendee |
 |  | AttendeeList |
 |  | ViewAttendee |
+
 ##  AttendeeMapPin
 | Responsibilities | Collaborators  |
 |------------------|----------------|
@@ -319,8 +318,8 @@
 |------------------|----------------|
 | Displays map | CreateEventActivity |
 | Enables user to search for an address when creating event | AttendeeMapPin |
-| Finds user location | b |
-| Gets address from touching a point in the map | b |
+| Finds user location |  |
+| Gets address from touching a point in the map |  |
 
 ##  MilestoneFragment
 | Responsibilities | Collaborators  |
@@ -333,20 +332,17 @@
 | Work with milestoneFragment and with EventDetailsActivity to show all milestones correctly in EventDetailsActivity | MilestoneFragment|
 |  | EventDetailsActivity |
 
-
 ##  Notification
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Notification class to hold Event poster, Notification title, body and date_time | NotificationAdapter |
-| work with NotificationAdapter and ShowNotificationsActivity to fill out all notifications in ShowNotificationsActivity | ShowNotificationsActivity |
-
+| Work with NotificationAdapter and ShowNotificationsActivity to fill out all notifications in ShowNotificationsActivity | ShowNotificationsActivity |
 
 ##  NotificationAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Inflate fragment_show_notifications to show each notification in ShowNotificationActivity by filling out each individual notification | ShowNotificationActivity   |
-| Use Notification class to fill out each notification properly.  | notification  |
-
+| Use Notification class to fill out each notification properly  | notification  |
 
 ##  Profile
 | Responsibilities | Collaborators  |
@@ -362,7 +358,6 @@
 | Work with GoogleServices and Firebase Cloud Messaging (FCM) to receive notification and parse all the data to build Notification when the app is open | Firebase Cloud Messaging (FCM) |
 | Work with AndroidManifest to open the ShowNotificationActivity when clicked on the notification | AndroidManifest  |
 | Inflate R.layout.notification |  |
-
 
 ##  ReuseQRCodeActivity
 | Responsibilities | Collaborators  |
@@ -380,13 +375,11 @@
 ##  SendNotification
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Send Notification to given device or topic. | FirebaseFirestore |
-| get authorization key from FirebaseFirestore | OkHttpClient |
+| Send Notification to given device or topic | FirebaseFirestore |
+| Get authorization key from FirebaseFirestore | OkHttpClient |
 | Use FCM (Firebase cloud messaging) to send notification using OkHttpClient | FirebaseMessaging (FCM) |
-| collaborate with other classes to send notification | Announcement |
+| Collaborate with other classes to send notification | Announcement |
 | | EventDetailsActivity |
-
-
 
 ##  ShareQRCodeActivity
 | Responsibilities | Collaborators  |
@@ -398,11 +391,10 @@
 ##  ShowNotificationsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| inflate fragment_show_notifications_list to show all notifications stored in FirebaseFirestore for all events subscribed by using NotificationAdapter to fill out each notification |FirebaseFirestore |
+| Inflate fragment_show_notifications_list to show all notifications stored in FirebaseFirestore for all events subscribed by using NotificationAdapter to fill out each notification |FirebaseFirestore |
 | Work with AndroidManifest and Receivenotification to open ShowNotificationsActivity when clicked on notification | AndroidManifest |
 | Work with profile to open ShowNotificationsActivity to show notification and go back to previous page | Receivenotification  |
 | | profile |
-
 
 ##  TimePickerFragment
 | Responsibilities | Collaborators  |
