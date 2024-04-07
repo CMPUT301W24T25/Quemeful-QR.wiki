@@ -83,3 +83,8 @@ April 6:
 - Final UML updated
 - Work on CRC cards (split between group members, everyone took on a section of classes) continued
 - Debugging continued
+
+April 7:
+- Continued merging all final versions into one
+- Debugging, testing, etc.
+- Begin wrapping up all aspects of final checkpoint, ensuring all feedback from part 3 was addressed
