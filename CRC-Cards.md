@@ -208,18 +208,17 @@
 ##  DateUtils
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Custom made class to store Date related methods | Home |
+| Converts dates of String type to Date type |
+| Checks if given date is today or not |
+
 
 ##  EditProfileActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Allows user to edit profile picture, first/last name, home page link, phone number and bio | Profile |
+| Enables saving to firebase | firebase |
+
 
 ##  EventAdapter
 | Responsibilities | Collaborators  |
@@ -300,10 +299,9 @@
 ##  Home
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Displays all events on the dashboard | EventDetailsActivity |
+| Organizes layout by date (today and upcoming events) | Events |
+| When event is clicked, goes to event details | EventsTodayAdapter |
 
 
 ##  MainActivity
@@ -354,10 +352,10 @@
 ##  Profile
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Displays user profile picture, name, home page, contact info, and bio | EditProfileActivity |
+| Enables user to change location permissions | Notifications |
+| Contains a link to view notifications page |  |
+| Contains link to edit profile information |  |
 
 ##  RecieveNotifications
 | Responsibilities | Collaborators  |
