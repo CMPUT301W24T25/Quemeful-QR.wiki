@@ -394,9 +394,9 @@
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | inflate fragment_show_notifications_list to show all notifications stored in FirebaseFirestore for all events subscribed |FirebaseFirestore |
-| Work with AndroidManifest and Receivenotification to open ShowNotificationsActivity when clicked on notification | b |
-| Work with profile to open ShowNotificationsActivity to show notification and go back to previous page | b |
-| a | b |
+| Work with AndroidManifest and Receivenotification to open ShowNotificationsActivity when clicked on notification | AndroidManifest |
+| Work with profile to open ShowNotificationsActivity to show notification and go back to previous page |Receivenotification   |
+| | profile |
 
 
 ##  TimePickerFragment
