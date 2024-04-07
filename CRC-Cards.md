@@ -1,5 +1,5 @@
-## Project Part 2
-# Firebase
+# Project Part 2
+## Firebase
 | Responsibilities           | Collaborator           |
 |--------------------------|----------------|
 | Stores event details     | Organizer      |
