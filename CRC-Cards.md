@@ -149,10 +149,9 @@
 ##  Announcement
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Get Title and Description about an announcement from user deligate sending notification work to sendNotification to send notification and work with FirebaseFirestore to save the notification in database to view all announcements in case if user missed a notification  | SendNotification |
+| Go back to AttendeeList  | FirebaseFirestore |
+
 
 ##  Attendee
 | Responsibilities | Collaborators  |
@@ -293,7 +292,7 @@
 | a | b |
 | a | b |
 
-##  Milestone
+##  MilestoneFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
