@@ -179,9 +179,9 @@
 ##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Allows user to create new event with all appropriate details | DatePickerFragment |
-| Prompts for QR code generation/reuse | TimePickerFragment |
-| Allows user to set limit on attendees | EventHelper |
+| Prompts user dialog to set event dates | DatePickerFragment |
+| Prompts user dialog to set event times | TimePickerFragment |
+| Used to add the newly created event with associated event details as parameters to the firebase | EventHelper |
 | Allows user to enter location | Event |
 | Allows user to see the event location in the map | MapActivity |
 | Allows user to reuse an existing QR code for any event check-in | ReuseQRCodeActvity |
@@ -191,10 +191,8 @@
 ##  DatePickerFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Allows user to pick a date for event start and ending from the a calendar dialog prompt | CreateNewEventActivity |
+
 
 ##  DateUtils
 | Responsibilities | Collaborators  |
@@ -268,10 +266,9 @@
 ##  GenerateNewQRActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Allows user to generate a unique QR code for attendee check-in | CreateNewEventActivity |
+| Uploads the generated unique attendee check-in QR codes as images in the fireStore Storage | FireStore Storage
+| Adds the generated unique attendee check-in QR codes as a field to the associated event in firebase database | FireStore Firebase
 
 ##  Home
 | Responsibilities | Collaborators  |
@@ -357,10 +354,8 @@
 ##  ScanQRActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Allows user to scan a QR code and display the event details on result | ViewEventActivity |
+
 
 ##  SendNotification
 | Responsibilities | Collaborators  |
