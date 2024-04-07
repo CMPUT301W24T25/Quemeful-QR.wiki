@@ -1,4 +1,5 @@
 # Project Part 2
+
 ## Firebase
 | Responsibilities           | Collaborator           |
 |--------------------------|----------------|
@@ -7,18 +8,14 @@
 | Store User data          | Administrator  |            
 |                          | Event          |
 
-# QR Code Scanner
-
-
+## QR Code Scanner
 | Responsibilities    | Collaborators  |
 |---------------------|----------------|
 | Scan QR code        |  Attendee  |
 | Check in Attendee   |Event       |
 |                     |Firebase    |
 
-
-# Event
-
+## Event
 | Responsibilities    | Collaborators  |
 |---------------------|----------------|
 | Generate QR code    | Organizer      |
@@ -26,22 +23,21 @@
 | Track real-time attendance | Firebase  |
 |                     | Event Manager |
 
-# Profile Manager
-
+## Profile Manager
 | Responsibilities        | Collaborators |
 |-------------------------|---------------|
 | Manage attendee profiles| Attendee      |
 | Upload profile          | Firebase      |
 | Generate profile        |               |
 
-# Notification Sender
+## Notification Sender
 | Responsibilities                      | Collaborators |
 |---------------------------------------|---------------|
 | Send notifications to event attendees | Event         |
 |                                       |  Attendee     |
 |                                       |  Organizer    |
 
-# Attendee
+## Attendee
 | Responsibilities                      | Collaborators        |
 |---------------------------------------|----------------------|
 | Scan QR code to check-in to events    | Organizer |
@@ -51,24 +47,21 @@
 | Generate default profile picture      | Profile Manager      |
 | Access app without login              |                      |
 
-# Event Manager
-
+## Event Manager
 | Responsibilities             | Collaborators  |
 |------------------------------|----------------|
 | Create, modify, and delete events | Organizer |
 | Manage event details         | Event|
 |                              |  Firebase |
 
-#  Poster Uploader
-
+##  Poster Uploader
 | Responsibilities | collaborators |  
 | ------------------------ | ------------- | 
 | Upload event posters  | Event            | 
 |                       | Oganizer         |  
 |                       | Firebase         |  
 
-# Administrator
-
+## Administrator
 | Responsibilities        | Collaborators      |
 |-------------------------|--------------------|
 | Remove events           | Event              |
@@ -78,10 +71,8 @@
 | Browse user profiles    |                    |
 | Browse uploaded images  |                    |
 
-
-
-# Organizer
- | Responsibilities                        | Collaborators          |
+## Organizer
+| Responsibilities                        | Collaborators          |
 |-----------------------------------------|-------------------------|
 | Create new events                       | QR Code Generator       |
 | Generate unique QR codes for events     | Firebase                |
@@ -93,24 +84,21 @@
 | Share event QR codes                    |                         |
 | Generate promotion QR codes             |                         |
 
-
-#  Check In Tracker
- | Responsibilities        | Collaborators  |
+##  Check In Tracker
+| Responsibilities        | Collaborators  |
 |-------------------------|----------------|
 | Track real-time attendance | Event         |
 |                         | Organizer     |
 |                         | Firebase      |
 
-# QR Code Generator
-
+## QR Code Generator
 | Responsibilities        | Collaborators  |
 |-------------------------|----------------|
 | Generate unique QR codes | Event         |
 |                         | Organizer     |
 |                         |      |
 
-#  Attendee Details
-
+## Attendee Details
 | Responsibilities                                      | Collaborators  |
 |-------------------------------------------------------|----------------|
 | Display the map where attendees are checking in       | Attendee |
@@ -119,11 +107,10 @@
 |                                                       |  Firebase  |
 
 
-#####################################
 
-## Project Part 4
+# Project Part 4
 
-#  AdminDashboardAdapter
+##  AdminDashboardAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -131,7 +118,7 @@
 | a | b |
 | a | b |
 
-#  AdminDashboardFragment
+##  AdminDashboardFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -139,7 +126,7 @@
 | a | b |
 | a | b |
 
-#  AdminEventAdapter
+##  AdminEventAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -147,7 +134,7 @@
 | a | b |
 | a | b |
 
-#  AdminEventDetailsActivity
+##  AdminEventDetailsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -155,7 +142,7 @@
 | a | b |
 | a | b |
 
-#  AdminEventFragment
+##  AdminEventFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -163,7 +150,7 @@
 | a | b |
 | a | b |
 
-#  Announcement
+##  Announcement
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -171,7 +158,7 @@
 | a | b |
 | a | b |
 
-#  Attendee
+##  Attendee
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -179,7 +166,7 @@
 | a | b |
 | a | b |
 
-#  AttendeeAdapter
+##  AttendeeAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -187,7 +174,7 @@
 | a | b |
 | a | b |
 
-#  AttendeesList
+##  AttendeesList
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -195,7 +182,7 @@
 | a | b |
 | a | b |
 
-#  CreateNewEventActivity
+##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -203,7 +190,7 @@
 | a | b |
 | a | b |
 
-#  DatePickerFragment
+##  DatePickerFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -211,7 +198,7 @@
 | a | b |
 | a | b |
 
-#  DateUtils
+##  DateUtils
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -219,7 +206,7 @@
 | a | b |
 | a | b |
 
-#  EditProfileActivity
+##  EditProfileActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -227,7 +214,7 @@
 | a | b |
 | a | b |
 
-#  EventClickListenerInterface
+##  EventClickListenerInterface
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -235,7 +222,7 @@
 | a | b |
 | a | b |
 
-#  EventDetailsActivity
+##  EventDetailsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -243,7 +230,7 @@
 | a | b |
 | a | b |
 
-#  EventHelper
+##  EventHelper
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -251,7 +238,7 @@
 | a | b |
 | a | b |
 
-#  Events
+##  Events
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -259,7 +246,7 @@
 | a | b |
 | a | b |
 
-#  EventsTodayAdapter
+##  EventsTodayAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -267,7 +254,7 @@
 | a | b |
 | a | b |
 
-#  GenerateNewQRActivity
+##  GenerateNewQRActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -275,7 +262,7 @@
 | a | b |
 | a | b |
 
-#  Home
+##  Home
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -283,7 +270,7 @@
 | a | b |
 | a | b |
 
-#  Location
+##  Location
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -291,7 +278,7 @@
 | a | b |
 | a | b |
 
-#  MainActivity
+##  MainActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -299,7 +286,7 @@
 | a | b |
 | a | b |
 
-#  MapActivity
+##  MapActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -307,7 +294,7 @@
 | a | b |
 | a | b |
 
-#  Milestone
+##  Milestone
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -315,7 +302,7 @@
 | a | b |
 | a | b |
 
-#  MilestoneAdapter
+##  MilestoneAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -323,7 +310,7 @@
 | a | b |
 | a | b |
 
-#  Notification
+##  Notification
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -331,7 +318,7 @@
 | a | b |
 | a | b |
 
-#  NotificationAdapter
+##  NotificationAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -339,7 +326,7 @@
 | a | b |
 | a | b |
 
-#  Profile
+##  Profile
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -347,7 +334,7 @@
 | a | b |
 | a | b |
 
-#  RecieveNotifications
+##  RecieveNotifications
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -355,7 +342,7 @@
 | a | b |
 | a | b |
 
-#  ScanQRActivity
+##  ScanQRActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -363,7 +350,7 @@
 | a | b |
 | a | b |
 
-#  SendNotification
+##  SendNotification
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -371,7 +358,7 @@
 | a | b |
 | a | b |
 
-#  ShowNotificationsActivity
+##  ShowNotificationsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -379,7 +366,7 @@
 | a | b |
 | a | b |
 
-#  TimePickerFragment
+##  TimePickerFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -387,7 +374,7 @@
 | a | b |
 | a | b |
 
-#  UpcomingEventsAdapter
+##  UpcomingEventsAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -395,7 +382,7 @@
 | a | b |
 | a | b |
 
-#  ViewAttendee
+##  ViewAttendee
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
@@ -403,7 +390,7 @@
 | a | b |
 | a | b |
 
-#  ViewEventActivity
+##  ViewEventActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | a | b |
