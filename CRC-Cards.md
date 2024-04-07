@@ -166,6 +166,11 @@
 | Use FirebaseFirestore to retrieve data from database to get correct details about attendee from EventID | Attendee |
 |  | AttendeeList |
 |  | ViewAttendee |
+##  AttendeeMapPin
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Stores attributes for map pin specifically for attendees | MapActivity |
+| | EventDetailsActivity |
 
 ##  AttendeesList
 | Responsibilities | Collaborators  |
@@ -175,6 +180,12 @@
 | incorporate swipe to reload to show latest updates for attendees | AdminEventDetailsActivity |
 | work with appropirate fragments/Activities to go and from AttendesList | EventDetilasActivity |
 | Change the current fragment fro AttendeesList to Announcement | Announcement |
+
+##  CalendarFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| a | b |
+| a | b |
 
 ##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
@@ -244,6 +255,12 @@
 |------------------|----------------|
 | Sets and gets all information pertaining to event | All classes with "Event" in it |
 
+##  EventMapPin
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Stores attributes for map pin specifically for events | MapActivity |
+| | EventDetailsActivity |
+
 ##  EventPromotionActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
@@ -288,13 +305,6 @@
 | a | b |
 | a | b |
 
-##  Location
-| Responsibilities | Collaborators  |
-|------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
 
 ##  MainActivity
 | Responsibilities | Collaborators  |
@@ -310,10 +320,10 @@
 ##  MapActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Displays map | CreateEventActivity |
+| Enables user to search for an address when creating event | AttendeeMapPin |
+| Finds user location | b |
+| Gets address from touching a point in the map | b |
 
 ##  MilestoneFragment
 | Responsibilities | Collaborators  |
@@ -401,6 +411,13 @@
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Allows user to pick a time for event start and ending from a clock dialog prompt | CreateNewEventActivity |
+
+##  UserSettings
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Stores sharedPreferences | MapActivity |
+| | EventDetailsActivity |
+| | Profile |
 
 ##  ViewAttendee
 | Responsibilities | Collaborators  |
