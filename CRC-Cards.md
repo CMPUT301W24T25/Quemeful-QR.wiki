@@ -113,42 +113,38 @@
 ##  AdminDashboardAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Fills recycler view with all profiles | Firebase |
+| Deletes profile pictures and updates view | ViewHolder |
+| Deletes profiles and updates view | AdminDashboardFragment |
+| Keeps count of profiles in view | Profile |
 
 ##  AdminDashboardFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Instanstiates recycler view of profiles | Firebase |
+| Calls on adapter to fill and update view | AdminDashboardAdapter |
+| Fetches profiles/users from database | Profile |
 
 ##  AdminEventAdapter
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Fills recycler view with all events | Firebase |
+| Deletes event posters and updates view | ViewHolder |
+| Deletes events and updates view | AdminEventFragment |
+|  | Event |
 
 ##  AdminEventDetailsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Presents all details regarding event from database | Firebase |
+| Fetches event ID from event fragment | AdminEventFragment |
 
 ##  AdminEventFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Instanstiates recycler view of events | Firebase |
+| Calls on adapter to fill and update view | AdminEventAdapter |
+| Fetches events from database | Event |
 
 ##  Announcement
 | Responsibilities | Collaborators  |
@@ -185,10 +181,14 @@
 ##  CreateNewEventActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Allows user to create new event with all appropriate details | DatePickerFragment |
+| Prompts for QR code generation/reuse | TimePickerFragment |
+| Allows user to set limit on attendees | EventHelper |
+| Allows user to enter location | Event |
+|  | MapActivity |
+|  | ReuseQRCodeActvity |
+|  | LimitAttendeeDialogFragment |
+|  | GenerateNewQRActivity |
 
 ##  DatePickerFragment
 | Responsibilities | Collaborators  |
