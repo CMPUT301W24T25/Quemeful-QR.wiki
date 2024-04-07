@@ -183,10 +183,10 @@
 | Prompts for QR code generation/reuse | TimePickerFragment |
 | Allows user to set limit on attendees | EventHelper |
 | Allows user to enter location | Event |
-|  | MapActivity |
-|  | ReuseQRCodeActvity |
-|  | LimitAttendeeDialogFragment |
-|  | GenerateNewQRActivity |
+| Allows user to see the event location in the map | MapActivity |
+| Allows user to reuse an existing QR code for any event check-in | ReuseQRCodeActvity |
+| Allows user to limit the number of attendees who can sign up for an event | LimitAttendeeDialogFragment |
+| Allows user to generate a unique QR code for attendee check-in to events | GenerateNewQRActivity |
 
 ##  DatePickerFragment
 | Responsibilities | Collaborators  |
