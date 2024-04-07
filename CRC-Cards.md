@@ -182,16 +182,16 @@
 | Prompts user dialog to set event dates | DatePickerFragment |
 | Prompts user dialog to set event times | TimePickerFragment |
 | Used to add the newly created event with associated event details as parameters to the firebase | EventHelper |
-| Allows user to enter location | Event |
 | Allows user to see the event location in the map | MapActivity |
 | Allows user to reuse an existing QR code for any event check-in | ReuseQRCodeActvity |
 | Allows user to limit the number of attendees who can sign up for an event | LimitAttendeeDialogFragment |
 | Allows user to generate a unique QR code for attendee check-in to events | GenerateNewQRActivity |
+| Uploads event details to firebase | FirebaseFirestore |
 
 ##  DatePickerFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Allows user to pick a date for event start and ending from the a calendar dialog prompt | CreateNewEventActivity |
+| Allows user to pick a date for event start and ending from a calendar dialog prompt | CreateNewEventActivity |
 
 
 ##  DateUtils
@@ -226,10 +226,12 @@
 ##  EventDetailsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Fetches details for given event from database | MapActivity |
+| Fetches details for given event from database | FirebaseFirestore |
 | Adjusts UI depending on user status (organizer/attendees) | EventHelper |
 | Allows organizers to see promotional QR code + attendees + milestones for their own events | Home |
-| Allows users to sign up for and check in to events | OpenEventPromotionActivity |
+| Allows users to sign up and check in to events by scanning a QR code | ScanQRActivity |
+| Allows user to generate a unique event promotional QR code that on scanning displays event details | EventPromotionActivity |
+| Allows users to see event locations in the map | MapActivity |
 
 ##  EventFragment
 | Responsibilities | Collaborators  |
@@ -245,15 +247,16 @@
 ##  EventPromotionActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Fetches event from database | Firebase |
-| Allows organizer to create and share promotional QR code | GeneratePromotionalQRCodeActivity |
-|  | EventHelper |
+| Fetches event from database | FirebaseFirestore |
+| Allows organizer to create and share a unique event promotional QR code | GeneratePromotionalQRCodeActivity |
+| Used to fetch the event details to be displayed on scanning the QR code | EventHelper |
+| Allows user to share the promotional QR code image via different apps | ShareQRCodeActivity |
 
 ##  Events
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Opens activity to create event | CreateNewEventActivity |
-| Implements calendar for users | CalendarFragment |
+| Allows user to create a new event | CreateNewEventActivity |
+| Allows user to see the calendar for the events | CalendarFragment |
 
 ##  EventsTodayAdapter
 | Responsibilities | Collaborators  |
@@ -267,8 +270,8 @@
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Allows user to generate a unique QR code for attendee check-in | CreateNewEventActivity |
-| Uploads the generated unique attendee check-in QR codes as images in the fireStore Storage | FireStore Storage
-| Adds the generated unique attendee check-in QR codes as a field to the associated event in firebase database | FireStore Firebase
+| Uploads the generated unique attendee check-in QR codes as images in the firebase storage | FirebaseStorage |
+| Adds the generated unique attendee check-in QR codes as a field to the associated event in firebase database | FirebaseFirestore |
 
 ##  Home
 | Responsibilities | Collaborators  |
@@ -376,10 +379,8 @@
 ##  TimePickerFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Allows user to pick a time for event start and ending from a clock dialog prompt | CreateNewEventActivity |
+
 
 ##  EventsTodayAdapter
 | Responsibilities | Collaborators  |
@@ -397,5 +398,5 @@
 ##  ViewEventActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Sets the view once attendee checks into event | EventHelper |
+| Sets the view once attendee checks into event as scanning result | EventHelper |
 | Retrieves information about event from database | Firebase |
