@@ -381,6 +381,13 @@
 | a | b |
 | a | b |
 
+##  ShareQRCodeActivity
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Allows user to share an existing unique event promotional QR code image to other apps | EventPromotionActivity |
+| Allows user to share a newly generated unique event promotional QR code image to other apps | GeneratePromotionalQRCodeActivity |
+| Fetches existing unique event promotional QR code from firebase storage | FirebaseStorage |
+
 ##  ShowNotificationsActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
@@ -394,15 +401,6 @@
 |------------------|----------------|
 | Allows user to pick a time for event start and ending from a clock dialog prompt | CreateNewEventActivity |
 
-
-##  EventsTodayAdapter
-| Responsibilities | Collaborators  |
-|------------------|----------------|
-| Fetches events from firebase | Firebase |
-| Fills recycler view for upcoming events| Home |
-| Allows administrators to delete event poster or event | ViewHolder |
-| Keeps track of count of upcoming events | EventHelper |
-
 ##  ViewAttendee
 | Responsibilities | Collaborators  |
 |------------------|----------------|
@@ -413,3 +411,8 @@
 |------------------|----------------|
 | Sets the view once attendee checks into event as scanning result | EventHelper |
 | Retrieves information about event from database | Firebase |
+
+##  ViewReuseQRItems
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Inflate fragment view for reuse an existing check-in QR code | ReuseQRCodeAdapter |
