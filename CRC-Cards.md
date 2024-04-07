@@ -144,7 +144,7 @@
 |------------------|----------------|
 | Instanstiates recycler view of events | Firebase |
 | Calls on adapter to fill and update view | AdminEventAdapter |
-| Fetches events from database | Event |
+| Fetches events from database |  |
 
 ##  Announcement
 | Responsibilities | Collaborators  |
@@ -292,10 +292,13 @@
 ##  MainActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| a | b |
-| a | b |
-| a | b |
-| a | b |
+| Randomly generates user name and profile based on meaningful attributes | Firebase |
+| Sets up databse | Home |
+| Initializes navigation bar | AdminDashboardFragment |
+| Navigates to events, create event, and profile page for non-admin users | Events |
+| Navigates to profiles, events, and profile page for admin | Profile |
+| Loads new fragments into fragment container | Fragment |
+| Saves information to internal storage |  |
 
 ##  MapActivity
 | Responsibilities | Collaborators  |
