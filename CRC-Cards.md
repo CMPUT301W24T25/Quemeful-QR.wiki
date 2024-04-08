@@ -367,6 +367,21 @@
 | Prompts user to pick an existing QR code from the pop up fragment | ReuseQRCodeFragment |
 | Creates the pop up fragment using custom adapter | ReuseQRCodeAdapter |
 
+##  ReuseQRCodeAdapter
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Fetches all attendee check-in QR codes stored in the firebase | FirebaseFirestore |
+| Prompts user to pick an existing QR code from the pop up fragment | ReuseQRCodeFragment |
+| Displays the QR code image to the user to enable scanning | ReuseQRCodeActivity |
+
+##  ReuseQRCodeFragment
+| Responsibilities | Collaborators  |
+|------------------|----------------|
+| Allows user to generate a unique QR code for attendee check-in | CreateNewEventActivity |
+| Creates the pop up fragment using custom adapter | ReuseQRCodeAdapter |
+
+
+
 ##  ScanQRActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
