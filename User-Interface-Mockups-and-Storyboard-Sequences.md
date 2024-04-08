@@ -12,5 +12,5 @@
 
 <img width="513" alt="Screen Shot 2024-04-06 at 6 11 18 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/a0ded51a-4bd5-4a18-b1a1-845ac63b2711">
 
-<img width="802" alt="Screen Shot 2024-04-08 at 2 16 59 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/a781493b-8ce1-41a5-8664-c3853edbb142">
+<img width="727" alt="Screen Shot 2024-04-08 at 2 32 17 PM" src="https://github.com/CMPUT301W24T25/Quemeful-QR/assets/100649220/f55d4ef3-9e2d-4234-b006-8e4957f32791">
 
