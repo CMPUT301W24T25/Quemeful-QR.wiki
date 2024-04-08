@@ -88,3 +88,9 @@ April 7:
 - Continued merging all final versions into one
 - Debugging, testing, etc.
 - Begin wrapping up all aspects of final checkpoint, ensuring all feedback from part 3 was addressed
+
+April 8:
+- Debugging complete
+- Small tweaks to design of app
+- All deliverables for project part 4 complete
+- Yay
