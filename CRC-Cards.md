@@ -162,14 +162,14 @@
 |------------------|----------------|
 | Set correct text for attendee name and number of times attendee checked in | FirebaseFirestore |
 | Use FirebaseFirestore to retrieve data from database to get correct details about attendee from EventID | Attendee |
-|  | AttendeeList |
-|  | ViewAttendee |
+| Creates list of attendees | AttendeeList |
+| Displays the all attendees signed up for an event | ViewAttendee |
 
 ##  AttendeeMapPin
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Stores attributes for map pin specifically for attendees | MapActivity |
-| | EventDetailsActivity |
+| Displays the map to user | EventDetailsActivity |
 
 ##  AttendeesList
 | Responsibilities | Collaborators  |
@@ -256,7 +256,7 @@
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Stores attributes for map pin specifically for events | MapActivity |
-| | EventDetailsActivity |
+| Displays the map to the user | EventDetailsActivity |
 
 ##  EventPromotionActivity
 | Responsibilities | Collaborators  |
@@ -342,7 +342,7 @@
 | Responsibilities | Collaborators  |
 |------------------|----------------|
 | Inflate fragment_show_notifications to show each notification in ShowNotificationActivity by filling out each individual notification | ShowNotificationActivity   |
-| Use Notification class to fill out each notification properly  | notification  |
+| Use Notification class to fill out each notification properly  | Notifications  |
 
 ##  Profile
 | Responsibilities | Collaborators  |
@@ -362,7 +362,7 @@
 ##  ReuseQRCodeActivity
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Allows user to generate a unique QR code for attendee check-in | CreateNewEventActivity |
+| Allows user to use existing QR code for attendee check-in through reuse button | CreateNewEventActivity |
 | Fetches all attendee check-in QR codes stored in the firebase | FirebaseFirestore |
 | Prompts user to pick an existing QR code from the pop up fragment | ReuseQRCodeFragment |
 | Creates the pop up fragment using custom adapter | ReuseQRCodeAdapter |
@@ -377,7 +377,7 @@
 ##  ReuseQRCodeFragment
 | Responsibilities | Collaborators  |
 |------------------|----------------|
-| Allows user to generate a unique QR code for attendee check-in | CreateNewEventActivity |
+| Allows user to trigger this fragment on button click in CreateNewEventActivity class  | CreateNewEventActivity |
 | Creates the pop up fragment using custom adapter | ReuseQRCodeAdapter |
 
 
